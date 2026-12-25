@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<title>Le Chantier, prova animazione</title>
+<meta name="claude:search" content="Unofficial scroll animation test for a rap label website concept by the studio FORM. Scrolling makes a realistic 3D backhoe loader dig above Monaco at night, then the camera drops into the pit and finds gold bars with a playable loop. Cinematic scrollytelling prototype in Italian and French.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700&family=Dela+Gothic+One&display=swap">
+<style>
+:root{color-scheme:dark;--oro:#ffc65c}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#060a1c;color:#fff;font:500 17px/1.45 Barlow,"Arial Narrow",sans-serif}
+h1,h2{font:400 clamp(44px,13vw,76px)/1.02 "Dela Gothic One",Impact,sans-serif;margin:0;text-wrap:balance}h2{font-size:clamp(36px,10.5vw,60px)}p{margin:0}
+#corsa{height:620vh;height:620lvh}
+#scena{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;place-items:center;background:#060a1c}
+canvas{position:absolute;inset:0;height:100%;width:100%;display:block}
+.pan{position:absolute;inset:0;margin:auto;width:100%;max-width:calc(100svh*.62);padding:74px 22px 26px;pointer-events:none;text-shadow:0 2px 18px rgba(0,0,0,.55)}
+.pan p{font-size:19px;max-width:34ch;margin-top:12px}.pan a,.pan button{pointer-events:auto}
+#fine{opacity:0;visibility:hidden}
+#giu{position:absolute;left:22px;bottom:30px;font-weight:700}
+#suona{margin-top:20px;display:inline-flex;gap:12px;align-items:center;min-height:52px;padding:0 24px 0 20px;border:0;border-radius:4px;background:var(--oro);color:#1d0f02;font:700 18px/1 Barlow,sans-serif;cursor:pointer}
+#suona svg{width:18px;height:18px;fill:currentColor}
+.bar{position:absolute;z-index:3;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 16px 10px 22px;font-size:14px;line-height:1.25;text-shadow:0 1px 8px #000}
+.lin{display:flex;flex:none}.lin button{min:0;width:44px;height:44px;background:none;border:0;color:#fff;font:700 16px Barlow,sans-serif;cursor:pointer;opacity:.65}.lin button[aria-pressed=true]{opacity:1;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+#car{position:absolute;inset:auto 0 0;height:4px;background:var(--oro);transform-origin:0 50%;transform:scaleX(0);z-index:4}
+footer{padding:44px 22px 60px;max-width:760px;margin:auto;display:grid;gap:14px}footer a{color:var(--oro)}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+</style></head><body>
+<main id="corsa"><div id="scena">
+<canvas id="c" width="720" height="1280" role="img"></canvas>
+<div class="bar"><span data-t="avviso"></span><span class="lin"><button data-l="it" lang="it" aria-label="Italiano">IT</button><button data-l="fr" lang="fr" aria-label="Français">FR</button></span></div>
+<div class="pan" id="inizio"><h1>Le Chantier</h1><p data-t="sotto"></p><span id="giu" data-t="giu"></span></div>
+<div class="pan" id="fine"><h2>Vraie Richesse</h2><p data-t="uscita"></p><button id="suona"><svg viewBox="0 0 20 20" aria-hidden="true"><path id="ico" d="M3 1 18 10 3 19Z"/></svg><span id="suonat"></span></button></div>
+<div id="car"></div></div></main>
+<footer><p data-t="nota"></p><p><span data-t="foto"></span> <a href="https://www.goodfreephotos.com/monaco/monaco-at-night-on-the-shoreline.jpg.php">Julius_Silver, Good Free Photos</a></p><p>FORM: t.porro@yahoo.com</p></footer>
+<script>
+{
+const N=89,$=i=>document.getElementById(i),T={
+it:{avviso:'Concept non ufficiale, ideato da FORM',sotto:'Sotto Monaco c’è qualcosa. Scava.',giu:'Scorri per scavare',uscita:'Tractopelle Musik, 30 ottobre 2026',on:'Ferma la base',off:'Ascolta la base',nota:'Prova di animazione di FORM. Nessun legame con TractoLabel, Tractopelle Musik o MC Pao. La base è originale, creata per questa prova: non è il brano.',foto:'Foto di Monaco:',alt:'Un tractopelle giallo scava di notte sopra Monaco e trova dei lingotti d’oro'},
+fr:{avviso:'Concept non officiel, imaginé par FORM',sotto:'Sous Monaco, il y a quelque chose. Creuse.',giu:'Fais défiler pour creuser',uscita:'Tractopelle Musik, 30 octobre 2026',on:'Arrêter la boucle',off:'Écouter la boucle',nota:'Essai d’animation de FORM. Aucun lien avec TractoLabel, Tractopelle Musik ou MC Pao. La boucle est originale, créée pour cet essai : ce n’est pas le morceau.',foto:'Photo de Monaco :',alt:'Un tractopelle jaune creuse la nuit au-dessus de Monaco et trouve des lingots d’or'}};
+let lin=(navigator.language||'it').toLowerCase().startsWith('fr')?'fr':'it';try{lin=localStorage.getItem('chantier-lingua')||lin}catch{}
+if(!T[lin])lin='it';
+let suona=false;
+const testi=()=>{document.documentElement.lang=lin;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=T[lin][e.dataset.t]);$('c').setAttribute('aria-label',T[lin].alt);$('suonat').textContent=T[lin][suona?'on':'off'];$('ico').setAttribute('d',suona?'M3 2h5v16H3zM12 2h5v16h-5z':'M3 1 18 10 3 19Z');document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lin))};
+document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{lin=b.dataset.l;try{localStorage.setItem('chantier-lingua',lin)}catch{}testi()});testi();
+
+/* fotogrammi: prima uno ogni otto, poi gli altri */
+const im=Array(N),cv=$('c'),g=cv.getContext('2d');let arr=0,pos=0,mira=0,ultimo=-1,att=0;
+const vicino=i=>{for(let k=0;k<N;k++){if(im[i-k])return i-k;if(im[i+k])return i+k}return-1};
+const misura=()=>{const r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2.5);cv.width=Math.round(r.width*d);cv.height=Math.round(r.height*d);ultimo=-1;chiedi()};
+const disegna=()=>{const i=vicino(Math.round(pos*(N-1)));if(i<0||i===ultimo)return;ultimo=i;const p=im[i],W=cv.width,H=cv.height,largo=W/H>.72,s=largo?H/p.height:Math.max(W/p.width,H/p.height),w=p.width*s,h=p.height*s;g.imageSmoothingQuality='high';
+ if(largo){g.filter='blur(40px) brightness(.45)';const z=W/p.width*1.1;g.drawImage(p,(W-p.width*z)/2,(H-p.height*z)/2,p.width*z,p.height*z);g.filter='none'}
+ g.drawImage(p,(W-w)/2,(H-h)/2,w,h)};
+const quota=(a,b,t)=>Math.min(1,Math.max(0,(t-a)/(b-a)));
+const vela=(e,o)=>{e.style.opacity=o;e.style.visibility=o<.02?'hidden':'visible'};
+const calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const passo=()=>{att=0;pos+=(mira-pos)*(calmo?1:.22);if(Math.abs(mira-pos)<.0006)pos=mira;disegna();vela($('inizio'),1-quota(.10,.24,pos));vela($('fine'),quota(.90,.975,pos));if(pos!==mira)chiedi()};
+const chiedi=()=>{att||=requestAnimationFrame(passo)};
+const scorri=()=>{const r=$('corsa').getBoundingClientRect();mira=quota(0,r.height-innerHeight,-r.top);if(suona&&mira<.8)ferma();chiedi()};
+addEventListener('scroll',scorri,{passive:true});addEventListener('resize',()=>{misura();scorri()});misura();scorri();
+const ordine=[...Array(N).keys()].sort((a,b)=>(a%8?a%4?a%2?3:2:1:0)-(b%8?b%4?b%2?3:2:1:0)||a-b);
+const carica=async()=>{while(ordine.length){const i=ordine.shift(),m=new Image();m.src=`/prova/f/${String(i).padStart(3,'0')}.webp`;try{await m.decode();im[i]=m;if(ultimo<0||Math.abs(i-pos*(N-1))<8){ultimo=-1;chiedi()}}catch{}arr++;$('car').style.transform=`scaleX(${arr/N})`;if(arr===N)$('car').style.opacity=0}};
+for(let k=0;k<6;k++)carica();
+
+/* base originale, sintetizzata */
+let ctx,out,tm=0,br;
+const ferma=()=>{clearInterval(tm);if(out)out.gain.setTargetAtTime(0,ctx.currentTime,.04);out=null;suona=false;testi()};
+const parti=()=>{ctx||=new(window.AudioContext||window.webkitAudioContext)();ctx.resume();if(!br){br=ctx.createBuffer(1,ctx.sampleRate*.4,ctx.sampleRate);const d=br.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1}
+ const o=out=ctx.createGain();o.gain.value=.6;const l=ctx.createDynamicsCompressor();o.connect(l).connect(ctx.destination);
+ const osc=(t,f,d,v,ty,cut,f2)=>{const a=ctx.createOscillator(),e=ctx.createGain(),q=ctx.createBiquadFilter();a.type=ty;a.frequency.setValueAtTime(f,t);if(f2)a.frequency.exponentialRampToValueAtTime(f2,t+.09);q.type='lowpass';q.frequency.setValueAtTime(cut,t);q.frequency.exponentialRampToValueAtTime(Math.max(120,cut*.3),t+d);e.gain.setValueAtTime(.0001,t);e.gain.exponentialRampToValueAtTime(v,t+.006);e.gain.exponentialRampToValueAtTime(.0005,t+d);a.connect(q).connect(e).connect(o);a.start(t);a.stop(t+d)};
+ const sof=(t,d,v,hp)=>{const s=ctx.createBufferSource(),e=ctx.createGain(),q=ctx.createBiquadFilter();s.buffer=br;q.type='highpass';q.frequency.value=hp;e.gain.setValueAtTime(v,t);e.gain.exponentialRampToValueAtTime(.0005,t+d);s.connect(q).connect(e).connect(o);s.start(t);s.stop(t+d)};
+ const hz=m=>440*2**((m-69)/12),bas=[29,29,25,24],cas=[0,3,6,10,14],camp=[[0,12],[3,15],[6,19],[8,18],[11,15],[14,12]],pas=60/138/2;let i=0,t=ctx.currentTime+.08;
+ const plan=()=>{while(t<ctx.currentTime+.35){const j=i%16,b=bas[(i>>4)%4];if(cas.includes(j)&&(j!==14||(i>>4)%2))osc(t,hz(b+12)*2.2,.75,.85,'sine',900,hz(b+12));if(j%8===4)sof(t,.2,.45,1100);sof(t,.04,j%2?.07:.13,8000);if(j===15)for(const k of[.33,.66])sof(t+pas*k,.03,.09,8000);for(const[a,n]of camp)if(a===j){osc(t,hz(b+24+n),.9,.12,'triangle',3200);osc(t,hz(b+24+n)*2.756,.35,.03,'sine',6000)}t+=pas;i++}};
+ plan();tm=setInterval(plan,100);suona=true;testi()};
+$('suona').onclick=()=>suona?ferma():parti();document.addEventListener('visibilitychange',()=>document.hidden&&suona&&ferma());
+}
+</script></body></html>
