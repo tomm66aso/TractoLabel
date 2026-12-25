@@ -1,6 +1,7 @@
 # Proposta per TractoLabel
 
-Concept non ufficiale di FORM per il sito di un'etichetta rap. Nessun legame con TractoLabel, Tractopelle Musik o MC Pao.
+Sito privato di FORM. Le pagine e le immagini stanno in `pacchetto.bin`, cifrato: si apre in fase di build con la variabile `CHIAVE_SITO` di Vercel.
 
-Sito statico, tutto in `index.html`: nessuna build. Ogni push su `main` aggiorna Vercel.
-`vercel.json` chiede ai motori di ricerca di non indicizzare le pagine.
+- `middleware.js`: fa entrare solo chi arriva dal link segreto
+- `api/apri.js`: controlla il codice del caveau (`CODICE_CAVEAU`)
+- `costruisci.mjs`: apre il pacchetto e prepara il sito
