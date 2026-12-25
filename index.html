@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Le Chantier, concept FORM</title>
+<meta name="claude:search" content="Unofficial concept website for a rap record label in Monaco, by the studio FORM. Scrolling drives a yellow backhoe loader down through coloured rock layers, one per release, with playable loops, a crew of hard hats, a vault for submitting demos and a label-side listening inbox. Illustrated scrollytelling music label site, in French.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Dela+Gothic+One&display=swap">
+<style>
+/* Nuit rouge Monaco, jaune engin, roches de l'ocre au bleu. L'audace : le bras qui descend avec le scroll. */
+:root{color-scheme:dark;--nuit:#3b0a1e;--jaune:#ffc400;--encre:#240a12;--clair:#fff4ea;--fond:#0b2a33;--w:clamp(430px,100vw,760px);--g:max(18px,(100% - 1200px)/2)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--nuit);color:var(--clair);font:500 17px/1.5 Barlow,"Arial Narrow",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Dela Gothic One",Impact,sans-serif;font-weight:400;line-height:1.06;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,52px)}p{margin:0;max-width:56ch}a{color:inherit}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;border:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 22px;background:var(--jaune);color:var(--encre);font-weight:700;text-decoration:none;border-radius:4px;box-shadow:0 5px 0 #b37d00}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #b37d00}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.note{background:var(--encre);padding:9px 18px;font-size:14px;text-align:center}
+.hero{position:relative;height:clamp(640px,calc(100svh - 40px),860px);overflow:hidden;background:linear-gradient(#3b0a1e,#a81e34 58%,#f0764c)}
+.hero nav{position:relative;z-index:3;display:flex;gap:4px 20px;padding:10px var(--g);font-weight:600}
+.hero nav a{min-height:44px;display:inline-flex;align-items:center;text-decoration:none}.hero nav a:hover{text-decoration:underline}
+.txt{position:relative;z-index:3;padding:clamp(8px,3vh,44px) var(--g) 0}
+.txt h1{font-size:clamp(46px,9vw,92px)}.txt p{margin:14px 0 22px;font-size:19px;line-height:1.4;max-width:32ch}
+#ville{position:absolute;left:0;bottom:0;width:100%;height:72%}
+#engin{position:absolute;bottom:-1px;right:max(0px,(100% - 1240px)/2);width:var(--w);height:auto;display:block}
+</style>
+<div class="note">Concept non officiel, imaginé par FORM pour TractoLabel</div>
+<header class="hero" id="haut">
+<svg id="ville" preserveAspectRatio="xMidYMax slice" viewBox="0 0 1400 600" aria-hidden="true"></svg>
+<nav aria-label="Menu"><a href="#sorties">Sorties</a><a href="#equipe">Équipe</a><a href="#demos">Démos</a><a href="#bureau">Bureau</a></nav>
+<div class="txt"><h1>Le Chantier</h1><p>TractoLabel, creusé sous Monaco. Chaque couche est une sortie. Tout en bas, un coffre pour les démos.</p><a class="btn" href="#sorties">Commencer à creuser</a></div>
+<svg id="engin" viewBox="0 0 720 420" role="img" aria-label="Un tractopelle jaune, bras plongé dans le sol">
+<defs><linearGradient id="v" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd9a0"/><stop offset="1" stop-color="#e2684c"/></linearGradient></defs>
+<path d="M0 404H720V420H0Z" fill="#240a12"/><ellipse cx="320" cy="405" rx="250" ry="8" fill="#14040a"/>
+<!-- chargeur -->
+<path d="M250 262 150 300 118 352 136 362 168 316 258 288Z" fill="#d99a00"/>
+<path d="M34 312Q28 398 52 402H142L128 330Z" fill="#ffc400"/><path d="M34 312Q28 398 52 402H78Q58 380 62 318Z" fill="#c98b00"/><path d="M52 402H8L30 390H60Z" fill="#7d8488"/>
+<path d="M238 268 152 330" stroke="#dfe6e8" stroke-width="7"/><path d="M238 268 196 298" stroke="#4d1420" stroke-width="13"/>
+<!-- châssis -->
+<path d="M178 330H470V356H178Z" fill="#3a0d18"/>
+<path d="M180 244Q182 226 204 224L322 214V336H180Z" fill="#ffc400"/><path d="M180 290H322V336H180Z" fill="#dfa000"/>
+<path d="M194 244h26M194 256h26M194 268h26M194 280h26" stroke="#7a4d00" stroke-width="5"/><path d="M262 220V160h12v59Z" fill="#4d1420"/><path d="M258 156h20v8h-20Z" fill="#24060e"/>
+<path d="M204 224 322 214V221L200 231Z" fill="#ffe27a"/>
+<!-- cabine -->
+<path d="M326 118H448L462 300H322Z" fill="#ffc400"/><path d="M338 132H382V250H334Z" fill="url(#v)"/><path d="M394 132H437L446 250H394Z" fill="url(#v)"/><path d="M338 214 382 148V176L336 244Z" fill="#fff" opacity=".45"/>
+<path d="M312 104H458Q466 104 466 112V122H306V112Q306 104 312 104Z" fill="#24060e"/><path d="M316 94h22v11h-22zM428 94h22v11h-22z" fill="#fff6c4"/>
+<path d="M322 262H459L462 300H470V340H322Z" fill="#dfa000"/>
+<!-- roues -->
+<g fill="#1d070d"><circle cx="222" cy="358" r="46"/><circle cx="404" cy="336" r="68"/></g>
+<g fill="none" stroke="#4a1c28" stroke-width="7" stroke-dasharray="9 9"><circle cx="222" cy="358" r="42"/><circle cx="404" cy="336" r="64"/></g>
+<g fill="#ffc400"><circle cx="222" cy="358" r="22"/><circle cx="404" cy="336" r="34"/></g><g fill="#a87200"><circle cx="222" cy="358" r="9"/><circle cx="404" cy="336" r="14"/></g>
+<!-- stabilisateur et bras -->
+<path d="M470 322 530 396H560V404H508V396L456 338Z" fill="#c98b00"/>
+<path d="M462 330 478 288 560 92Q572 66 602 62L632 60 640 88 606 98Q594 102 588 114L508 306 488 340Z" fill="#ffc400"/><path d="M488 340 508 306 588 114Q594 102 606 98L640 88 637 78 600 87Q584 91 577 107L494 306 474 336Z" fill="#c98b00"/>
+<path d="M500 262 546 124" stroke="#4d1420" stroke-width="15"/><path d="M536 154 582 84" stroke="#dfe6e8" stroke-width="7"/>
+<path d="M609 52H641V420H609Z" fill="#ffc400"/><path d="M630 52H641V420H630Z" fill="#c98b00"/><circle cx="625" cy="76" r="14" fill="#4d1420"/><circle cx="625" cy="76" r="5" fill="#dfe6e8"/>
+</svg></header>
+
+<style>
+#sous{position:relative}
+.puits{position:absolute;z-index:2;top:0;bottom:0;right:calc(max(0px,(100% - 1240px)/2) + var(--w)*.037);width:calc(var(--w)*.19);overflow:hidden;pointer-events:none}
+.trou{position:absolute;inset:0;transform:translateY(calc(-100% + 150px));will-change:transform}
+.trou::before{content:"";position:absolute;inset:0 0 14px;background:rgba(24,4,12,.8);clip-path:polygon(0 0,100% 0,100% calc(100% - 20px),88% 100%,70% calc(100% - 9px),52% 100%,30% calc(100% - 7px),14% 100%,0 calc(100% - 24px))}
+.bras{position:absolute;top:0;bottom:70px;left:50%;width:calc(var(--w)*.0445);margin-left:calc(var(--w)*-.0222);background:repeating-linear-gradient(transparent 0 232px,rgba(36,6,14,.8) 232px 238px),linear-gradient(90deg,#ffc400 65%,#c98b00 65%)}
+.godet{position:absolute;bottom:6px;left:4%;width:92%}
+.prof{position:absolute;bottom:138px;left:4px;right:4px;background:var(--clair);color:var(--encre);text-align:center;font-weight:700;font-size:16px;line-height:30px;border-radius:3px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.motte{position:absolute;width:12px;height:10px;border-radius:40% 60% 50% 45%;bottom:30px}
+.c{position:relative;padding:44px calc(max(0px,(100% - 1240px)/2) + var(--w)*.227 + 18px) 48px var(--g);background:var(--k);color:var(--t);margin-top:-16px;clip-path:var(--clip)}
+.c .dec{position:absolute;inset:0;width:100%;height:100%;z-index:0}.c>*:not(.dec){position:relative;z-index:1}
+.intro{margin-top:0;padding-block:52px 60px}.intro p{margin-top:12px}
+.sortie{display:grid;grid-template-columns:88px 1fr;gap:4px 18px;align-items:center}
+.sortie h3{font-size:clamp(23px,4.2vw,44px);overflow-wrap:break-word}.sortie p{font-size:16px;line-height:1.35;margin-top:6px}
+.disque{width:88px;height:88px;border-radius:50%;padding:0;background:radial-gradient(circle,var(--p) 0 29%,#16050b 30% 44%,#34131d 45% 46%,#16050b 47% 57%,#34131d 58% 59%,#16050b 60%);display:grid;place-items:center;box-shadow:0 5px 0 rgba(0,0,0,.35)}
+.disque svg{width:22px;height:22px;fill:#16050b}.disque[aria-pressed=true]{animation:tour 1.8s linear infinite}@keyframes tour{to{transform:rotate(1turn)}}
+@media(max-width:560px){.sortie{grid-template-columns:1fr;align-content:center}.disque{width:76px;height:76px}}
+#equipe{--k:#0f4650;--t:var(--clair);padding-block:64px 90px}
+.casques{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:26px 16px;margin-top:28px;padding:0;list-style:none}
+.casques li{text-align:center;font-weight:700;line-height:1.2;border-top:5px solid #0a3038}.casques svg{display:block;width:100%;max-width:130px;margin:0 auto 6px}
+.pt{font-size:15px;margin-top:26px}
+</style>
+<div id="sous">
+<div class="puits" aria-hidden="true"><div class="trou" id="trou"><div class="bras"></div><div class="prof" id="prof">0 m</div>
+<svg class="godet" viewBox="0 0 130 124"><path d="M46 0H84V34H46Z" fill="#c98b00"/><circle cx="65" cy="22" r="10" fill="#4d1420"/><path d="M20 28H116Q124 78 92 104H26Q4 70 20 28Z" fill="#ffc400"/><path d="M20 28H50Q34 70 52 104H26Q4 70 20 28Z" fill="#d69700"/><path d="M20 28H116L117 40H17Z" fill="#ffe27a"/><path d="M24 100H94L90 122 80 104 70 124 60 104 48 124 40 104 28 122Z" fill="#cfd6d8"/></svg></div></div>
+<section id="sorties" aria-label="Sorties"></section>
+<section class="c" id="equipe"><h2>L’équipe du chantier</h2><ul class="casques" id="casques"></ul><p class="pt">Noms associés publiquement aux sorties du label. Liste et portraits à valider avec lui.</p></section>
+</div>
+
+<style>
+#demos{position:relative;background:#0b2a33;padding:clamp(56px,8vw,96px) var(--g);margin-top:-1px}
+.coffre{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.coffre>svg{width:100%;max-width:520px;margin:auto;display:block}#volant{transform-origin:250px 250px;transition:transform 1.3s cubic-bezier(.3,0,.2,1)}
+form{display:grid;gap:16px;margin-top:24px}label{display:grid;gap:6px;font-weight:600}
+input,textarea{width:100%;min-height:50px;padding:11px 14px;font-size:17px;background:#e9eef0;color:#10242a;border:0;border-radius:4px}textarea{min-height:84px;resize:vertical}
+#ok{font-weight:600;color:var(--jaune);min-height:1.5em}.mini{font-size:15px}
+.ecoute{margin-top:clamp(56px,7vw,88px);background:#e9eef0;color:#10242a;border-radius:6px;padding:clamp(20px,3.5vw,40px)}
+.ecoute h2{font-size:clamp(27px,3.6vw,40px)}.ecoute>p{margin-top:8px}
+#boite{list-style:none;margin:20px 0 0;padding:0}
+#boite li{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:6px 16px;align-items:center;padding:16px 0;border-top:2px solid #b9c4c8}
+#boite b{display:block;font-size:19px;overflow-wrap:anywhere}#boite .q{overflow-wrap:anywhere;line-height:1.35}
+#boite .disque{width:52px;height:52px;--p:#ffc400}#boite .disque svg{width:13px;height:13px}
+.act{display:flex;gap:8px}.act button{min-height:44px;padding:8px 16px;border-radius:4px;background:#cbd5d8;font-weight:700}.act [data-e=garder][aria-pressed=true]{background:var(--jaune)}.act [data-e=passer][aria-pressed=true]{background:#10242a;color:#fff}
+@media(max-width:700px){.coffre{grid-template-columns:1fr}.coffre>svg{max-width:320px}#boite li{grid-template-columns:52px minmax(0,1fr)}.act{grid-column:1/-1}.act button{flex:1}}
+</style>
+<section id="demos"><div class="coffre">
+<svg viewBox="0 0 500 500" role="img" aria-label="Porte ronde d’un coffre-fort en acier"><defs><linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e4eaec"/><stop offset="1" stop-color="#8b9ba1"/></linearGradient></defs>
+<circle cx="250" cy="250" r="244" fill="#061a20"/><circle cx="250" cy="250" r="226" fill="#5e7077"/><circle cx="250" cy="250" r="206" fill="url(#ac)"/><g id="rivets" fill="#4b5c63"></g><circle cx="250" cy="250" r="150" fill="#9fadb2"/><path d="M144 356A150 150 0 0 0 356 144 150 150 0 0 1 144 356Z" fill="#7b8b91"/>
+<g id="volant"><g stroke="#c98b00" stroke-width="20" stroke-linecap="round"><path d="M250 146V354M160 198 340 302M160 302 340 198"/></g><circle cx="250" cy="250" r="92" fill="none" stroke="#ffc400" stroke-width="20"/><circle cx="250" cy="250" r="34" fill="#ffc400"/><circle cx="250" cy="250" r="13" fill="#4d1420"/><g fill="#4d1420"><circle cx="250" cy="146" r="13"/><circle cx="250" cy="354" r="13"/><circle cx="160" cy="198" r="13"/><circle cx="340" cy="302" r="13"/><circle cx="160" cy="302" r="13"/><circle cx="340" cy="198" r="13"/></g></g></svg>
+<div><h2>Dépose ta démo au coffre</h2><p style="margin-top:12px">Un nom, un lien, une phrase. Le label écoute depuis le fond du chantier.</p>
+<form id="f"><label for="nom">Nom d’artiste<input id="nom" required maxlength="50" autocomplete="off"></label><label for="lien">Lien d’écoute privé<input id="lien" type="url" required maxlength="300" placeholder="https://"></label><label for="mot">Ta phrase<textarea id="mot" maxlength="140"></textarea></label><button class="btn">Déposer la démo</button><p id="ok" role="status"></p><p class="mini">Version de démonstration : rien n’est envoyé, tout reste sur cette page.</p></form></div></div>
+<div class="ecoute"><h2>Côté label : la file d’écoute</h2><p>Cette partie serait privée. Écouter, garder, passer, sans fouiller dans les messages Instagram.</p><p class="mini">Artistes et sons fictifs, pour l’exemple.</p><ul id="boite"></ul></div></section>
+
+<style>
+#bureau{background:var(--jaune);color:var(--encre);padding:clamp(56px,8vw,96px) var(--g) 40px}
+#bureau dl{margin:28px 0 0}#bureau dl div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:16px;padding:18px 0;border-top:3px solid var(--encre);align-items:baseline}
+#bureau dt{font:400 clamp(20px,3vw,32px)/1.1 "Dela Gothic One",Impact,sans-serif}#bureau dd{margin:0}
+footer{background:var(--encre);padding:36px var(--g) 48px;display:grid;gap:12px}footer p{max-width:74ch}footer a{overflow-wrap:anywhere}
+</style>
+<section id="bureau"><h2>Le bureau</h2><dl>
+<div><dt>Presse</dt><dd>Dossiers, photos et communiqués à télécharger, au même endroit.</dd></div>
+<div><dt>Booking</dt><dd>Dates, cachets et fiches techniques, artiste par artiste.</dd></div>
+<div><dt>Licences</dt><dd>Demandes de synchro pour films, marques et jeux.</dd></div>
+<div><dt>Boutique</dt><dd>Album, vinyle et textile sont déjà sur <a href="https://tractopellemusik.store/">tractopellemusik.store</a></dd></div></dl></section>
+<footer><p><strong>Concept non officiel.</strong> Projet spontané du studio FORM, sans lien avec TractoLabel, Tractopelle Musik ou MC Pao. Aucun logo, aucune photo et aucun morceau du label n’est utilisé. Dessins et boucles sonores originaux.</p><p>FORM : <a href="mailto:t.porro@yahoo.com">t.porro@yahoo.com</a></p></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),calme=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const alea=s=>()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const JOUE='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 1 18 10 4 19Z"/></svg>',PAUSE='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 2h5v16H3zM12 2h5v16h-5z"/></svg>';
+
+/* Monaco, la nuit : relief, tours en amphithéâtre, fenêtres */
+{const r=alea(11);let h='<circle cx="980" cy="70" r="46" fill="#ffd9a0"/><path d="M0 330 130 210 260 250 420 90 560 170 700 120 880 230 1050 130 1220 220 1400 150V600H0Z" fill="#8c1a33"/>';
+[['#74152d',270,120,.25],['#561026',360,110,.45],['#3a0a1c',450,100,.6]].forEach(([k,base,amp,p])=>{let x=-10;while(x<1400){const l=34+r()*52,y=base+Math.sin(x/210)*40-r()*amp;h+=`<path d="M${x|0} ${y|0}h${l|0}V600h-${l|0}Z" fill="${k}"/>`;if(r()>.6)h+=`<path d="M${x+l*.3|0} ${y-14|0}h${l*.4|0}v15h-${l*.4|0}Z" fill="${k}"/>`;for(let b=y+12;b<585;b+=17)for(let a=x+7;a<x+l-9;a+=12)if(r()<p*.45)h+=`<path d="M${a|0} ${b|0}h6v8h-6Z" fill="${r()>.3?'#ffc95c':'#ff8f5e'}"/>`;x+=l+r()*7}});$('ville').innerHTML=h}
+
+/* Sorties : date connue au jour, sinon milieu du mois (env.) */
+const S=[['Wang Yu','Alkpote','2026-11-19','19 novembre 2026','#e59a35',1],['Fins stratèges','Alkpote','2026-11-05','5 novembre 2026','#ea7a35',1],['Vraie Richesse','Tractopelle Musik','2026-10-30','30 octobre 2026','#ec6148',1],['Tracto x L’Univeuw','Tractopelle Musik, L’Univeuw','2026-08-15','août 2026','#b93342'],['Summer Brainrot','Tractopelle Musik','2026-07-15','juillet 2026','#962a4b'],['Jugement dernier','Tractopelle Musik, Alkpote','2026-05-15','mai 2026','#742656'],['Parabellum','Tractopelle Musik','2026-04-15','avril 2026','#57275f'],['Tracto City','Tractopelle Musik','2026-02-15','février 2026','#3f2b66'],['Tracto Origins','Tractopelle Musik','2025-12-18','18 décembre 2025','#2b3568'],['Ping Pong','Alkpote','2025-11-20','20 novembre 2025','#1c4163']];
+const auj=new Date();auj.setHours(12,0,0,0);
+const jours=d=>{const[a,m,j]=d.split('-');return Math.max(1,Math.round((auj-new Date(a,m-1,j,12))/864e5))};
+const bord=s=>{const r=alea(s),p=[];for(let i=0;i<=14;i++)p.push(`${(i*100/14).toFixed(1)}% ${(r()*15).toFixed(0)}px`);return`polygon(${p.join()},100% 100%,0 100%)`};
+const cailloux=(s,n)=>{const r=alea(s);let h='';for(let i=0;i<n;i++){const x=42+r()*58,y=12+r()*84,w=8+r()*34;h+=`<svg x="${x}%" y="${y}%" width="${w}" height="${w*.7}" viewBox="0 0 40 28"><path d="M3 16 10 4 25 1 38 11 34 24 14 27Z" fill="${r()>.5?'#000':'#fff'}" opacity="${r()>.5?.13:.09}"/><path d="M10 4 25 1 38 11 22 12Z" fill="#fff" opacity=".12"/></svg>`}return`<svg class="dec" aria-hidden="true">${h}</svg>`};
+let avant=0;
+$('sorties').innerHTML=`<div class="c intro" style="--k:#e3b04b;--t:#240a12;--clip:none">${cailloux(3,16)}<h2>Un mètre par jour</h2><p>Plus tu descends, plus tu remontes le temps. Touche un disque pour écouter la couche.</p></div>`+S.map((s,i)=>{const d=jours(s[2]),h=230+Math.min(150,(d-avant)*1.7);avant=d;return`<article class="c sortie" data-d="${d}" style="--k:${s[4]};--t:${s[5]?'#240a12':'#fff4ea'};--p:${s[5]?'#fff4ea':'#ffc400'};--clip:${bord(i+20)};min-height:${h|0}px">${cailloux(i+40,20)}<button class="disque" data-son="${i}" data-n="${esc(s[0])}"></button><div><h3>${esc(s[0])}</h3><p>${esc(s[1])}<br>${s[3]}</p></div></article>`}).join('')+`<div class="c" style="--k:#14404f;--t:#fff4ea;--clip:${bord(77)};padding-block:36px"><p>Boucles originales, composées pour ce concept. Les vrais extraits prendraient leur place.</p></div>`;
+$('equipe').style.setProperty('--clip',bord(90));
+
+$('casques').innerHTML=[['MC Pao','#ffc400'],['Deuklo','#ec6148'],['Alkpote','#fff4ea'],['Tmax','#e59a35'],['Baby Kirua','#f29bb0'],['Taxi B','#ffc400'],['Soleil Noir','#1b1012'],['Coyote Jo Bastard','#b93342'],['Veust','#7fb6c4'],['J Lord','#fff4ea']].map(([n,k])=>`<li><svg viewBox="0 0 130 104" aria-hidden="true"><path d="M65 0V18" stroke="#cfd6d8" stroke-width="5"/><path d="M20 78Q18 20 65 18 112 20 110 78Z" fill="${k}"/><path d="M82 21Q112 32 110 78H90Q96 44 82 21Z" fill="#000" opacity=".22"/><path d="M56 15H74V78H56Z" fill="${k}"/><path d="M56 15H62V78H56Z" fill="#fff" opacity=".4"/><path d="M70 15H74V78H70Z" fill="#000" opacity=".25"/><path d="M8 76H122Q126 90 112 90H18Q4 90 8 76Z" fill="${k}"/><path d="M8 83H123Q122 90 112 90H18Q8 90 8 83Z" fill="#000" opacity=".28"/></svg>${n}</li>`).join('');
+$('rivets').innerHTML=[...Array(16)].map((_,i)=>`<circle cx="${250+178*Math.cos(i*Math.PI/8)}" cy="${250+178*Math.sin(i*Math.PI/8)}" r="11"/>`).join('');
+
+/* Le bras suit le scroll */
+const sous=$('sous'),trou=$('trou'),prof=$('prof');let rep=[],H=0,prevu=0,dernier=0,motte=0;
+const mesure=()=>{H=sous.offsetHeight;const t=sous.getBoundingClientRect().top;rep=[[150,0],...[...document.querySelectorAll('[data-d]')].map(e=>[e.getBoundingClientRect().top-t+40,+e.dataset.d])];bouge()};
+const bouge=()=>{prevu=0;const y=Math.max(150,Math.min(H-8,innerHeight*.66-sous.getBoundingClientRect().top));trou.style.transform=`translateY(${y-H}px)`;
+ let d=rep[rep.length-1][1];for(let i=1;i<rep.length;i++)if(y<rep[i][0]){const[a,b]=rep[i-1],[c,e]=rep[i];d=b+(e-b)*Math.max(0,(y-a)/(c-a));break}
+ prof.textContent=d<1?'0 m':'−'+Math.round(d)+' m';
+ if(!calme&&y-dernier>14&&performance.now()-motte>70){motte=performance.now();for(let i=0;i<3;i++){const m=document.createElement('i');m.className='motte';m.style.left=20+Math.random()*60+'%';m.style.background=['#e59a35','#742656','#fff4ea'][i];trou.append(m);m.animate([{transform:'none',opacity:1},{transform:`translate(${Math.random()*70-35}px,-${50+Math.random()*60}px) rotate(200deg)`,opacity:1,offset:.6},{transform:`translate(${Math.random()*80-40}px,10px) rotate(400deg)`,opacity:0}],{duration:650,easing:'ease-out'}).onfinish=()=>m.remove()}}
+ dernier=y};
+addEventListener('scroll',()=>{prevu||=requestAnimationFrame(bouge)},{passive:true});
+const ro=new ResizeObserver(mesure);ro.observe(sous);addEventListener('resize',mesure);mesure();
+
+/* Boucles originales, synthétisées */
+let ctx,sortieAudio,minuteur=0,actif=null,bruit;
+const icone=()=>document.querySelectorAll('.disque').forEach(b=>{const o=b.dataset.son===actif;b.innerHTML=o?PAUSE:JOUE;b.setAttribute('aria-pressed',o);b.setAttribute('aria-label',(o?'Arrêter ':'Écouter ')+b.dataset.n)});
+const stop=()=>{clearInterval(minuteur);if(sortieAudio){sortieAudio.gain.setTargetAtTime(0,ctx.currentTime,.03);sortieAudio=null}actif=null;icone()};
+const joue=id=>{if(actif===id)return stop();stop();ctx||=new(window.AudioContext||window.webkitAudioContext)();ctx.resume();
+ if(!bruit){bruit=ctx.createBuffer(1,ctx.sampleRate*.3,ctx.sampleRate);const b=bruit.getChannelData(0);for(let i=0;i<b.length;i++)b[i]=Math.random()*2-1}
+ const out=sortieAudio=ctx.createGain();out.gain.value=.55;const lim=ctx.createDynamicsCompressor();out.connect(lim).connect(ctx.destination);
+ const n=+id,r=alea(n*97+5),pas=60/(124+r()*32)/4*(r()>.5?1:1.12),base=41+Math.floor(r()*7),gam=[0,3,5,7,8,12,15],mel=[...Array(16)].map(()=>r()<.42?gam[r()*7|0]:null),k=[...Array(32)].map((_,i)=>i%16===0||(i%2===0&&r()<.24)),bas=[0,0,-4,-2][r()*4|0],forme=['triangle','square','sawtooth'][n%3];mel[0]=0;
+ const note=(t,f,d,g,type,f2)=>{const o=ctx.createOscillator(),v=ctx.createGain(),q=ctx.createBiquadFilter();o.type=type;o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+.07);q.type='lowpass';q.frequency.value=type==='sine'?900:1700;v.gain.setValueAtTime(g,t);v.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(q).connect(v).connect(out);o.start(t);o.stop(t+d)};
+ const souffle=(t,d,g,f)=>{const s=ctx.createBufferSource(),v=ctx.createGain(),q=ctx.createBiquadFilter();s.buffer=bruit;q.type='highpass';q.frequency.value=f;v.gain.setValueAtTime(g,t);v.gain.exponentialRampToValueAtTime(.001,t+d);s.connect(q).connect(v).connect(out);s.start(t);s.stop(t+d)};
+ const hz=m=>440*2**((m-69)/12);let i=0,t=ctx.currentTime+.06;
+ const plan=()=>{while(t<ctx.currentTime+.3){const j=i%32,dec=j>15?bas:0;if(k[j])note(t,hz(base+12+dec)*2,.5,.75,'sine',hz(base+dec));if(j%16===8)souffle(t,.18,.5,1300);if(j%2===0||(j>27))souffle(t,.045,.16,7500);const m=mel[j%16];if(m!==null)note(t,hz(base+24+m+dec),.34,.13,forme);t+=pas;i++}};
+ actif=id;plan();minuteur=setInterval(plan,90);icone()};
+document.addEventListener('visibilitychange',()=>document.hidden&&actif&&stop());
+
+/* Coffre et file d'écoute */
+let boite=[{n:'Nora Vex',m:'Drill lente, enregistrée dans une cave à Nice.',e:'',s:101},{n:'Kilo Sable',m:'Un couplet, pas de refrain, deux minutes.',e:'garder',s:102},{n:'Mina Tonnerre',m:'Je rappe en français et en italien.',e:'',s:103}];
+const dessine=()=>{$('boite').innerHTML=boite.map((b,i)=>`<li><button class="disque" data-son="${b.s}" data-n="${esc(b.n)}"></button><div><b>${esc(b.n)}</b><span class="q">${esc(b.m||'Sans message')}</span></div><div class="act">${[['garder','Garder'],['passer','Passer']].map(([e,l])=>`<button data-i="${i}" data-e="${e}" aria-pressed="${b.e===e}">${l}</button>`).join('')}</div></li>`).join('');icone()};
+document.addEventListener('click',e=>{const d=e.target.closest('.disque');if(d)return joue(d.dataset.son);const a=e.target.closest('[data-e]');if(a){const{i,e:v}=a.dataset;boite[i].e=boite[i].e===v?'':v;dessine();document.querySelector(`[data-i="${i}"][data-e="${v}"]`).focus()}});
+let tours=0;
+$('f').addEventListener('submit',e=>{e.preventDefault();const n=$('nom').value.trim();if(!n){$('ok').textContent='Écris ton nom d’artiste.';$('nom').focus();return}boite.unshift({n,m:$('mot').value.trim(),e:'',s:104+boite.length});dessine();$('f').reset();$('volant').style.transform=`rotate(${tours+=420}deg)`;$('ok').textContent='Démo déposée. Elle est en tête de la file d’écoute, juste en dessous.'});
+const demarre=d=>{if(d?.boite){boite=d.boite;for(const i of['nom','lien','mot'])$(i).value=d[i]||''}dessine()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({boite,nom:$('nom').value,lien:$('lien').value,mot:$('mot').value}));
+dessine();hot?.ready?hot.ready(demarre):demarre(hot?.data);
+}
+</script></body></html>
